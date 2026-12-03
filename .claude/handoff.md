@@ -8,6 +8,20 @@ sem Claude píše, kde se přestalo, aby se dalo pokračovat i z notebooku.
 
 ---
 
+## STAV 2026-11-27 (odpoledne) — Pirátský ostrov předělaný, větev `pribeh-piratsky-ostrov` (PR)
+PR #25 (fáze B+C) čeká na merge. Na větvi `pribeh-piratsky-ostrov` (navazuje na #25) je předělávka
+Pirátského ostrova podle zadání uživatele, ověřená v Play (story 4 + tp 340 -200):
+`FortressTower.cs` (7 věží ze 3 Kenney dílů, 3 s dělem na výšce 3,02, 6 HP, rozpad + prach + sutiny,
+`GameData.fortressTowersDown`), brána na úseku nejblíž molu + molo se přestaví proti bráně
+(`AlignPierToGate`, `GridManager.SetOrCreateTile`), `MegaIslandMarker.BlocksWalkingAt` (zdi, věže,
+chatrče; bránou se projde — ověřeno skutečnou chůzí), nádvoří `BuildYard` (chatrče, bedny, sudy,
+vlajky, palma, polní dělo; prkenný chodník zrušen — terén uvnitř stoupá a prkna se zanořovala),
+strážci jen uvnitř hradeb. Míření: `AimAssist.cs` (náměr i směr na cíl v kuželu 14°, předsazení
+plující lodi), zaměřovač, `CannonBall.SHIP_HIT_RADIUS = 1.4` (ověřeno: zásahy plující lodi sedí).
+EditMode 45/45. Neověřeno: build, split-screen. Možný další krok: „Věže x/7“ v checklistu HUD.
+
+---
+
 ## STAV 2026-11-27 — fáze B (vzhled) + C (dokončení příběhu) hotové, větev `pribeh-faze-bc`
 Fáze A je v main (PR #24). Na větvi `pribeh-faze-bc`: karta kapitoly, checklist v HUD, nálada ostrovů
 (západ slunce / zelená mlha / bouře s deštěm a blesky), hudba generovaná kódem, stín megalodona + trofej,
